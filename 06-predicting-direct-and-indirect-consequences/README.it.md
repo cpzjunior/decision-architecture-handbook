@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
 # 6. Prevedere le Conseguenze Dirette e Indirette
 
 Immagina un giocatore di scacchi di fronte a una posizione complessa sulla scacchiera. Individua una mossa promettente, ma non può valutarla soltanto in base al suo effetto immediato. Deve considerare come l'avversario potrebbe rispondere, quali alternative rimarranno disponibili e come ogni risposta potrebbe modificare la posizione dei pezzi. Una mossa che a prima vista sembra vantaggiosa può esporre un pezzo importante, creare una vulnerabilità o condurre a una posizione dalla quale sarà difficile uscire. Allo stesso modo, una mossa che non produce un guadagno immediato può preparare una combinazione di mosse capace di aprire nuove possibilità alcune mosse più avanti. Il giocatore deve quindi analizzare non soltanto ciò che la sua mossa produce, ma anche ciò che rende possibile o probabile nelle mosse successive.

@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
 # 2. Understanding the Domain of a Decision
 
 Imagine a biologist studying a species. To understand its characteristics and behavior, they do not observe only the individual. They also need to consider the ecosystem in which it lives, the organisms with which it interacts, the resources on which it depends, and the conditions that influence its existence.

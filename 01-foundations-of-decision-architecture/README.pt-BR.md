@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
 # 1. Fundamentos da Arquitetura de Decisão
 
 Este guia propõe seis fundamentos para compreender decisões. Eles não constituem uma definição universal da Arquitetura de Decisão, nem devem ser entendidos como etapas de um processo ou como uma lista de elementos obrigatórios. São uma proposição conceitual para tornar explícitas características recorrentes das decisões e as relações entre elas.

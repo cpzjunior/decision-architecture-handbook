@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
 # 1. Fondamenti dell'Architettura delle Decisioni
 
 Questa guida propone sei fondamenti per comprendere le decisioni. Non costituiscono una definizione universale dell'Architettura delle Decisioni, né devono essere intesi come fasi di un processo o come un elenco di elementi obbligatori. Sono una proposta concettuale per rendere esplicite caratteristiche ricorrenti delle decisioni e le relazioni tra esse.

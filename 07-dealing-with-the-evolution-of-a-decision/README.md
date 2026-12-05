@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
 # 7. Dealing with the Evolution of a Decision
 
 Imagine a chronicler who follows the development of a city of which they are a part. They witness the construction of new roads, participate in discussions about changes to neighborhood organization, and observe how the arrival of companies transforms the daily lives of residents. When recording these events, they seek to preserve not only what happened, but also the circumstances in which each change occurred, the motivations that influenced it, and the effects that began to emerge. Because they are embedded in the reality they follow, the chronicler also experiences these transformations and must update their understanding as new facts emerge. Their records preserve the city's trajectory and help explain how each stage contributed to shaping the current situation.

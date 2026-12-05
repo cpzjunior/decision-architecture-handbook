@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
 # 5. Managing Risks and Uncertainties
 
 Imagine a trader facing a trading opportunity in the financial market. Prices fluctuate, new information emerges continuously, and conditions that seemed favorable just a few minutes ago may change. There is no way to know for certain whether an asset's price will rise or fall, but the trader must decide whether it is worth taking a position. To do so, the trader examines the available information, assesses the fundamentals of the analysis, considers different scenarios, and determines how much they are willing to risk. They also establish conditions for closing the trade if the market behaves differently from what was expected. Their goal is not to infallibly predict the next move, but to make informed decisions and keep risk within tolerable limits.

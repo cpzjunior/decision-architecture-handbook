@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
 # 7. Gestionando la Evolución de una Decisión
 
 Imagina a un cronista que sigue el desarrollo de una ciudad de la que forma parte. Presencia la construcción de nuevas vías, participa en los debates sobre cambios en la organización de los barrios y observa cómo la llegada de empresas transforma la rutina de los habitantes. Al registrar estos acontecimientos, procura preservar no solo lo que ocurrió, sino también las circunstancias en las que tuvo lugar cada cambio, las motivaciones que lo influyeron y los efectos que comenzaron a surgir. Como está inserto en la realidad que sigue, el cronista también vive las transformaciones y necesita actualizar su comprensión a medida que se presentan nuevos hechos. Sus registros preservan el recorrido de la ciudad y ayudan a comprender cómo cada etapa contribuyó a configurar la situación actual.

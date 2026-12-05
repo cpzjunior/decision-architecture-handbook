@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
 # 5. Gestire i rischi e le incertezze
 
 Immagina un trader di fronte a un'opportunità di operare sul mercato finanziario. I prezzi si muovono, emergono continuamente nuove informazioni e le condizioni che sembravano favorevoli pochi minuti prima possono cambiare. Non può sapere con certezza se il prezzo di un'attività salirà o scenderà, ma deve decidere se valga la pena assumere una posizione. A tal fine, esamina le informazioni disponibili, valuta i fondamenti della propria analisi, considera diversi scenari e stabilisce quanto è disposto a rischiare. Definisce inoltre le condizioni per chiudere l'operazione qualora il mercato si comporti diversamente da quanto previsto. Il suo obiettivo non è prevedere infallibilmente il prossimo movimento, ma prendere decisioni fondate e mantenere il rischio entro limiti che sia in grado di sostenere.

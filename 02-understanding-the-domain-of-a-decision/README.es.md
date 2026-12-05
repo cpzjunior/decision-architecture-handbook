@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
 # 2. Comprendiendo el Dominio de una Decisión
 
 Imagina un biólogo estudiando una especie. Para comprender sus características y su comportamiento, no observa únicamente al individuo. También necesita considerar el ecosistema en el que vive, los organismos con los que interactúa, los recursos de los que depende y las condiciones que influyen en su existencia.

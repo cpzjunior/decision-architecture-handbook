@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
 # Introduction
 
 The initial idea behind this work was to develop a methodological reference for Solution Architecture that would play a role similar to that of the PMBOK in Project Management. I felt the need for an approach that would organize the discipline's knowledge and practices, providing solution architects with a reference to guide their work.

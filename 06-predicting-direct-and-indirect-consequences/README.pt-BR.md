@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
 # 6. Prevendo Consequências Diretas e Indiretas
 
 Imagine um enxadrista diante de uma posição complexa no tabuleiro. Ele identifica uma jogada promissora, mas não pode avaliá-la apenas pelo efeito imediato. Precisa considerar como o adversário poderá responder, quais alternativas permanecerão disponíveis e como cada resposta poderá alterar a posição das peças. Uma jogada que parece vantajosa à primeira vista pode expor uma peça importante, criar uma vulnerabilidade ou conduzir a uma posição da qual será difícil sair. Da mesma forma, uma jogada que não produz um ganho imediato pode preparar uma combinação de movimentos capaz de abrir novas possibilidades algumas etapas adiante. O enxadrista precisa, portanto, analisar não apenas o que sua jogada produz, mas também o que ela torna possível ou provável nas jogadas seguintes.

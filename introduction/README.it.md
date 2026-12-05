@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
 # Introduzione
 
 L'idea iniziale di questo lavoro era sviluppare un riferimento metodologico per l'Architettura delle Soluzioni che svolgesse un ruolo simile a quello del PMBOK nella Gestione dei Progetti. Sentivo la mancanza di un approccio che organizzasse le conoscenze e le pratiche della disciplina, offrendo all'architetto delle soluzioni un riferimento per orientare il proprio lavoro.

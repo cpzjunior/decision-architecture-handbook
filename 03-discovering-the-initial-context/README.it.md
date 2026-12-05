@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
 # 3. Scoprire il Contesto Iniziale
 
 Immaginiamo un giornalista che riceve un incarico su un'azienda che intende espandere le proprie attività in una nuova regione. La decisione sembra promettente: vi sono segnali di domanda, il mercato presenta un potenziale di crescita e l'organizzazione ritiene di essere nelle condizioni di cogliere l'opportunità. Prima di realizzare il servizio, tuttavia, il giornalista deve comprendere meglio lo scenario. Da dove provengono i segnali di domanda? Chi sono i potenziali clienti? Quali caratteristiche rendono attraente questa regione? Quali condizioni possono favorire l'espansione e quali possono ostacolarla? L'opportunità che ha motivato l'incarico è il punto di partenza dell'indagine, non una conclusione sulla fattibilità dell'iniziativa.

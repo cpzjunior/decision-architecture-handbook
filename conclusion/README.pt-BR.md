@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
 # Conclusão
 
 Ao longo deste guia, procurei organizar uma perspectiva que permita compreender decisões em diferentes contextos, desde a condução de projetos, a arquitetura de soluções e o desenvolvimento de negócios até a experiência do usuário, a carreira profissional e a vida pessoal. Embora essas áreas tenham objetivos e características próprias, todas envolvem situações em que precisamos compreender condições, estabelecer direções, avaliar possibilidades e lidar com os efeitos de nossas escolhas. A identificação desses elementos comuns foi o que tornou possível reunir os fundamentos apresentados neste trabalho.

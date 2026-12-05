@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
 # 4. Establishing Objectives
 
 In the previous chapters, we laid the foundations for guiding a decision. First, we put on the biologist's hat to understand the domain in which the decision is situated, identify its elements, and examine their relationships. Then, we assumed the role of the investigative reporter to understand what happens in that domain and why a particular situation requires attention. Now, it is up to the navigator to establish the destination that will give direction to the decision and evaluate the possible routes to reach it.

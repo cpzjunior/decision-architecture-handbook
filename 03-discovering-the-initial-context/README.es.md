@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
 # 3. Descubriendo el Contexto Inicial
 
 Imagina a un periodista que recibe un encargo sobre una empresa que pretende expandir sus operaciones a una nueva región. La decisión parece prometedora: hay señales de demanda, el mercado presenta potencial de crecimiento y la organización cree que está en condiciones de aprovechar la oportunidad. Sin embargo, antes de elaborar el reportaje, el periodista necesita comprender mejor el escenario. ¿De dónde provienen las señales de demanda? ¿Quiénes son los clientes potenciales? ¿Qué características hacen atractiva esta región? ¿Qué condiciones pueden favorecer la expansión y cuáles pueden dificultarla? La oportunidad que motivó el encargo es el punto de partida de la investigación, no una conclusión sobre la viabilidad de la iniciativa.

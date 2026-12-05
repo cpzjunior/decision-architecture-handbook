@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
 # 6. Previendo Consecuencias Directas e Indirectas
 
 Imaginemos a un ajedrecista ante una posición compleja en el tablero. Identifica una jugada prometedora, pero no puede evaluarla únicamente por su efecto inmediato. Necesita considerar cómo podría responder el adversario, qué alternativas seguirán disponibles y cómo cada respuesta podría alterar la posición de las piezas. Una jugada que parece ventajosa a primera vista puede exponer una pieza importante, crear una vulnerabilidad o conducir a una posición de la que será difícil salir. Del mismo modo, una jugada que no produce una ganancia inmediata puede preparar una combinación de movimientos capaz de abrir nuevas posibilidades algunas jugadas más adelante. Por lo tanto, el ajedrecista debe analizar no solo lo que produce su jugada, sino también lo que hace posible o probable en las jugadas siguientes.

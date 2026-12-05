@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
 # 7. Gestire l'evoluzione di una decisione
 
 Immaginate un cronista che segue lo sviluppo di una città di cui fa parte. Assiste alla costruzione di nuove strade, partecipa alle discussioni sui cambiamenti nell'organizzazione dei quartieri e osserva come l'arrivo di nuove aziende trasformi la routine degli abitanti. Nel registrare questi avvenimenti, cerca di preservare non soltanto ciò che è accaduto, ma anche le circostanze in cui si è verificato ogni cambiamento, le motivazioni che lo hanno influenzato e gli effetti che hanno iniziato a manifestarsi. Poiché è inserito nella realtà che osserva, il cronista vive anche in prima persona le trasformazioni e deve aggiornare la propria comprensione man mano che emergono nuovi fatti. I suoi resoconti preservano il percorso della città e aiutano a comprendere come ogni fase abbia contribuito a determinare la situazione attuale.

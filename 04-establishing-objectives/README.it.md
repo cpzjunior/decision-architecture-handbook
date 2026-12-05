@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
 # 4. Definizione degli obiettivi
 
 Nei capitoli precedenti, abbiamo costruito le basi per orientare una decisione. Per prima cosa, abbiamo indossato il cappello del biologo per comprendere il dominio in cui essa è inserita, identificarne gli elementi ed esaminarne le relazioni. Poi, abbiamo assunto il ruolo del giornalista investigativo per comprendere che cosa accade in quel dominio e perché una determinata situazione richiede attenzione. Ora spetta al navigatore stabilire la destinazione che darà una direzione alla decisione e valutare le possibili rotte per raggiungerla.

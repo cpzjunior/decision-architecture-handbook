@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
 # 1. Foundations of Decision Architecture
 
 This guide proposes six foundations for understanding decisions. They do not constitute a universal definition of Decision Architecture, nor should they be understood as stages of a process or as a list of mandatory elements. They are a conceptual proposition intended to make recurring characteristics of decisions and the relationships between them explicit.

@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
 # 5. Administrando Riscos e Incertezas
 
 Imagine um trader diante de uma oportunidade de operação no mercado financeiro. Os preços se movimentam, novas informações surgem continuamente e as condições que pareciam favoráveis há poucos minutos podem mudar. Ele não tem como saber com certeza se o preço de um ativo vai subir ou cair, mas precisa decidir se vale a pena assumir uma posição. Para isso, examina as informações disponíveis, avalia os fundamentos de sua análise, considera diferentes cenários e define quanto está disposto a arriscar. Também estabelece condições para encerrar a operação caso o mercado se comporte de maneira diferente da esperada. Seu objetivo não é prever infalivelmente o próximo movimento, mas tomar decisões fundamentadas e manter o risco dentro de limites que possa suportar.

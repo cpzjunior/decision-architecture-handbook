@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
 # 3. Discovering the Initial Context
 
 Imagine a journalist who receives an assignment about a company that intends to expand its operations into a new region. The decision seems promising: there are signs of demand, the market shows growth potential, and the organization believes it is in a position to seize the opportunity. Before producing the story, however, the journalist needs to gain a better understanding of the situation. Where are the signs of demand coming from? Who are the potential customers? What characteristics make this region attractive? What conditions could facilitate the expansion, and which could make it more difficult? The opportunity that prompted the assignment is the starting point of the investigation, not a conclusion about the feasibility of the initiative.

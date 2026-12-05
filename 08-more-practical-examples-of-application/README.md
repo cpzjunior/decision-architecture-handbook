@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
 # 8. More Practical Examples of Application
 
 In the previous chapters, we examined six dimensions of Decision Architecture: understanding the domain, discovering the initial context, establishing objectives, managing risks and uncertainties, anticipating direct and indirect consequences, and dealing with the evolution of a decision. Now, we will bring these dimensions together in concrete situations, examining how they contribute to structuring decisions across different areas.

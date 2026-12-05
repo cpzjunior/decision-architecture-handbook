@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
 # 4. Estabelecendo Objetivos
 
 Nos capítulos anteriores, construímos as bases para orientar uma decisão. Primeiro, vestimos o chapéu do biólogo para compreender o domínio em que ela está inserida, identificar seus elementos e examinar suas relações. Depois, assumimos o papel do repórter investigativo para compreender o que acontece nesse domínio e por que determinada situação exige atenção. Agora, cabe ao navegador estabelecer o destino que dará direção à decisão e avaliar as rotas possíveis para alcançá-lo.

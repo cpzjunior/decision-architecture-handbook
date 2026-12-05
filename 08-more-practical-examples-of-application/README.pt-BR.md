@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
 # 8. Mais Exemplos Práticos de Aplicação
 
 Nos capítulos anteriores, examinamos seis dimensões da Arquitetura de Decisão: compreender o domínio, descobrir o contexto inicial, estabelecer objetivos, administrar riscos e incertezas, prever consequências diretas e indiretas e lidar com a evolução de uma decisão. Agora, vamos reunir essas dimensões em situações concretas, acompanhando como elas contribuem para estruturar decisões em diferentes áreas.

@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
 # 3. Descobrindo o Contexto Inicial
 
 Imagine um jornalista que recebe uma pauta sobre uma empresa que pretende expandir suas operações para uma nova região. A decisão parece promissora: há sinais de demanda, o mercado apresenta potencial de crescimento e a organização acredita que possui condições de aproveitar a oportunidade. Antes de produzir a matéria, porém, o jornalista precisa compreender melhor o cenário. De onde vêm os sinais de demanda? Quem são os potenciais clientes? Que características tornam essa região atraente? Quais condições podem favorecer a expansão e quais podem dificultá-la? A oportunidade que motivou a pauta é o ponto de partida da investigação, não uma conclusão sobre a viabilidade da iniciativa.

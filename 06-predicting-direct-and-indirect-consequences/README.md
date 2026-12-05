@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
 # 6. Predicting Direct and Indirect Consequences
 
 Imagine a chess player facing a complex position on the board. They identify a promising move, but they cannot evaluate it solely by its immediate effect. They need to consider how the opponent might respond, which alternatives will remain available, and how each response might alter the position of the pieces. A move that initially appears advantageous may expose an important piece, create a vulnerability, or lead to a position that will be difficult to escape. Likewise, a move that produces no immediate gain may prepare a combination of moves capable of opening up new possibilities a few steps ahead. The chess player must therefore analyze not only what their move produces, but also what it makes possible or likely in subsequent moves.

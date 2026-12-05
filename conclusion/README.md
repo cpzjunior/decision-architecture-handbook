@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
 # Conclusion
 
 Throughout this guide, I have sought to organize a perspective that makes it possible to understand decisions across different contexts, from project management, solution architecture, and business development to user experience, professional careers, and personal life. Although these fields have their own objectives and characteristics, they all involve situations in which we need to understand conditions, establish directions, evaluate possibilities, and deal with the effects of our choices. Identifying these common elements made it possible to bring together the foundations presented in this work.
