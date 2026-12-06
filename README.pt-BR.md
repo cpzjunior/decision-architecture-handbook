@@ -56,6 +56,10 @@ Eles são escritos em inglês porque o inglês é predominante nos dados de trei
 
 Os arquivos `README.ai.md` são representações derivadas. O arquivo `README.pt-BR.md` permanece como a fonte original e canônica.
 
+## Skill de Arquitetura de Decisão
+
+A [skill decision-architecture](./skills/decision-architecture/SKILL.md) foi criada a partir do conteúdo deste livro para auxiliar usuários a estruturar, analisar e evoluir suas decisões. Ela aplica as seis dimensões interdependentes do livro sem depender de um método específico, ajudando a esclarecer o contexto, os objetivos, as incertezas, as consequências e os próximos passos.
+
 ## Licença
 
 Este repositório é licenciado sob [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).

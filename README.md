@@ -56,6 +56,10 @@ They are written in English because English is predominant in the training data 
 
 The `README.ai.md` files are derived representations. The `README.pt-BR.md` file remains the original and canonical source.
 
+## Decision Architecture skill
+
+The [decision-architecture skill](./skills/decision-architecture/SKILL.md) was developed from the content of this book to help users structure, analyze, and evolve their decisions. It applies the book's six interdependent dimensions in a method-independent way, supporting users as they clarify context, objectives, uncertainty, consequences, and next steps.
+
 ## License
 
 This repository is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
