@@ -46,6 +46,10 @@ Os artigos são originalmente escritos em português brasileiro.
 
 O mantenedor incluiu apenas idiomas nos quais possui algum grau de proficiência, em vez de depender exclusivamente de traduções geradas por IA. Contribuições para revisar traduções para idiomas adicionais são bem-vindas e permitirão que ele amplie o suporte a outros idiomas.
 
+## Formatos do guia
+
+A pasta [output](./output/) disponibiliza versões do guia em PDF e EPUB em português brasileiro, inglês, espanhol e italiano.
+
 ## Conteúdo legível por IA
 
 O repositório está intencionalmente disponível para indexação e processamento por mecanismos de busca, sistemas de IA e outras ferramentas automatizadas.

@@ -46,6 +46,10 @@ Los artículos se escriben originalmente en portugués brasileño.
 
 El mantenedor incluyó únicamente idiomas en los que posee algún grado de competencia, en lugar de depender exclusivamente de traducciones generadas por IA. Las contribuciones para revisar traducciones a idiomas adicionales son bienvenidas y permitirán que amplíe el soporte a otros idiomas.
 
+## Formatos del libro
+
+La carpeta [output](./output/) contiene versiones de la guía en PDF y EPUB en portugués brasileño, inglés, español e italiano.
+
 ## Contenido legible por IA
 
 El repositorio está intencionalmente disponible para su indexación y procesamiento por motores de búsqueda, sistemas de IA y otras herramientas automatizadas.

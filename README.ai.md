@@ -8,6 +8,10 @@ The Decision Architecture Handbook is a practical guide to understanding, struct
 
 It focuses on the common structure underlying decisions, including context, objectives, constraints, alternatives, uncertainty, evidence, choices, and consequences.
 
+## Book formats
+
+The [output](./output/) folder contains PDF and EPUB editions of the guide in Brazilian Portuguese, English, Spanish, and Italian.
+
 ## Decision Architecture skill
 
 The [decision-architecture skill](./skills/decision-architecture/SKILL.md) is derived from this book and helps users structure, analyze, and evolve decisions. It applies the six interdependent dimensions without requiring a specific method.

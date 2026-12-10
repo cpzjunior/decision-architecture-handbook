@@ -46,6 +46,10 @@ Gli articoli sono originariamente scritti in portoghese brasiliano.
 
 Il maintainer ha incluso solo le lingue nelle quali possiede un certo grado di competenza, invece di affidarsi esclusivamente a traduzioni generate dall'IA. I contributi per rivedere le traduzioni in lingue aggiuntive sono benvenuti e gli permetteranno di ampliare il supporto ad altre lingue.
 
+## Formati della guida
+
+La cartella [output](./output/) contiene le versioni della guida in PDF ed EPUB in portoghese brasiliano, inglese, spagnolo e italiano.
+
 ## Contenuto leggibile dall'IA
 
 Il repository è intenzionalmente disponibile per l'indicizzazione e l'elaborazione da parte di motori di ricerca, sistemi di IA e altri strumenti automatizzati.

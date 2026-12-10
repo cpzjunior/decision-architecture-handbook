@@ -46,6 +46,10 @@ Articles are originally written in Brazilian Portuguese.
 
 The maintainer has only included languages in which he has some degree of proficiency, rather than relying solely on AI-generated translations. Contributions to review translations into additional languages are welcome and would enable him to expand language support.
 
+## Book formats
+
+The [output](./output/) folder contains PDF and EPUB editions of the guide in Brazilian Portuguese, English, Spanish, and Italian.
+
 ## AI-readable content
 
 The repository is intentionally available for indexing and processing by search engines, AI systems, and other automated tools.
