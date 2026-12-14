@@ -8,6 +8,14 @@ The Decision Architecture Handbook is a practical guide to understanding, struct
 
 It focuses on the common structure underlying decisions, including context, objectives, constraints, alternatives, uncertainty, evidence, choices, and consequences.
 
+## Decision Architecture Series
+
+This handbook is the foundation of the Decision Architecture series. Companion guides apply its concepts to specific contexts:
+
+* [The Architect in the Age of AIs](https://github.com/cpzjunior/the-architect-in-the-age-of-ais): architectural decisions in AI systems.
+* [The Architect-Manager Handbook](https://github.com/cpzjunior/the-architect-manager-handbook): decisions at the boundary between project management and solution architecture.
+* [The Architect-Entrepreneur Handbook](https://github.com/cpzjunior/the-architect-entrepreneur-handbook): business decisions for technology professionals who want to start a company.
+
 ## Decision Architecture skill
 
 The [decision-architecture skill](./skills/decision-architecture/SKILL.md) is derived from this book and helps users structure, analyze, and evolve decisions. It applies the six interdependent dimensions without requiring a specific method.

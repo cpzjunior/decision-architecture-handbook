@@ -19,6 +19,14 @@ Il contesto cambia, gli strumenti cambiano e le decisioni evolvono. La struttura
 
 Questo è un progetto aperto ed evolutivo, sviluppato in questo repository man mano che vengono incorporati concetti, esempi e apprendimenti.
 
+## Serie Architettura delle Decisioni
+
+Questa guida è il libro di base della serie Architettura delle Decisioni. Le altre guide applicano i suoi concetti a contesti specifici e possono essere lette in modo indipendente.
+
+* [Guida dell'Architetto nell'Era delle IA](https://github.com/cpzjunior/the-architect-in-the-age-of-ais): decisioni architetturali nei sistemi con IA.
+* [Guida dell'Architetto-Manager](https://github.com/cpzjunior/the-architect-manager-handbook): decisioni al confine tra la gestione dei progetti e l'architettura delle soluzioni.
+* [Guida dell'Architetto-Imprenditore](https://github.com/cpzjunior/the-architect-entrepreneur-handbook): decisioni di business per i professionisti della tecnologia che desiderano fare impresa.
+
 ## Indice
 
 - [Metadata](./metadata/it.yaml)

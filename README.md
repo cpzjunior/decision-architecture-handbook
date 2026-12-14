@@ -19,6 +19,14 @@ The context changes, the tools change, and decisions evolve. The structure that 
 
 This is an open and evolving project, developed in this repository as concepts, examples, and learnings are incorporated.
 
+## Decision Architecture Series
+
+This handbook is the foundation of the Decision Architecture series. The other guides apply its concepts to specific contexts and can be read independently.
+
+* [The Architect in the Age of AIs](https://github.com/cpzjunior/the-architect-in-the-age-of-ais): architectural decisions in AI systems.
+* [The Architect-Manager Handbook](https://github.com/cpzjunior/the-architect-manager-handbook): decisions at the boundary between project management and solution architecture.
+* [The Architect-Entrepreneur Handbook](https://github.com/cpzjunior/the-architect-entrepreneur-handbook): business decisions for technology professionals who want to start a company.
+
 ## Index
 
 - [Metadata](./metadata/en.yaml)

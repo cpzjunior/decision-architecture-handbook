@@ -19,6 +19,14 @@ O contexto muda, as ferramentas mudam e as decisões evoluem. A estrutura que pe
 
 Este é um projeto aberto e evolutivo, desenvolvido neste repositório à medida que conceitos, exemplos e aprendizados são incorporados.
 
+## Série Arquitetura de Decisão
+
+Este guia é o livro-base da série Arquitetura de Decisão. Os demais guias aplicam seus conceitos a contextos específicos e podem ser lidos de forma independente.
+
+* [Guia do Arquiteto na Era das IAs](https://github.com/cpzjunior/the-architect-in-the-age-of-ais): decisões de arquitetura em sistemas com IA.
+* [Guia do Arquiteto-Gestor](https://github.com/cpzjunior/the-architect-manager-handbook): decisões na fronteira entre gestão de projetos e arquitetura de soluções.
+* [Guia do Arquiteto-Empreendedor](https://github.com/cpzjunior/the-architect-entrepreneur-handbook): decisões de negócio para profissionais de tecnologia que desejam empreender.
+
 ## Índice
 
 - [Metadata](./metadata/pt-BR.yaml)
@@ -28,7 +36,7 @@ Este é um projeto aberto e evolutivo, desenvolvido neste repositório à medida
 - [2. Compreendendo o Domínio de uma Decisão](./02-understanding-the-domain-of-a-decision/README.pt-BR.md)
 - [3. Descobrindo o Contexto Inicial](./03-discovering-the-initial-context/README.pt-BR.md)
 - [4. Estabelecendo Objetivos](./04-establishing-objectives/README.pt-BR.md)
-- [5. Administrando Riscos e Incertezas](/05-managing-risks-and-uncertainties/README.pt-BR.md)
+- [5. Administrando Riscos e Incertezas](./05-managing-risks-and-uncertainties/README.pt-BR.md)
 - [6. Prevendo Consequências Diretas e Indiretas](./06-predicting-direct-and-indirect-consequences/README.pt-BR.md)
 - [7. Lidando com a Evolução de uma Decisão](./07-dealing-with-the-evolution-of-a-decision/README.pt-BR.md)
 - [8. Mais Exemplos Práticos de Aplicação](./08-more-practical-examples-of-application/README.pt-BR.md)
