@@ -18,7 +18,7 @@ This handbook is the foundation of the Decision Architecture series. Companion g
 
 ## Decision Architecture skill
 
-The [decision-architecture skill](./skills/decision-architecture/SKILL.md) is derived from this book and helps users structure, analyze, and evolve decisions. It applies the six interdependent dimensions without requiring a specific method.
+The [decision-architecture skill](https://github.com/cpzjunior/skills/tree/main/business/decision-architecture) is derived from this book and helps users structure, analyze, and evolve decisions. It applies the six interdependent dimensions without requiring a specific method.
 
 ## Content Index
 

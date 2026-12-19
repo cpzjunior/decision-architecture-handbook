@@ -70,7 +70,7 @@ I file `README.ai.md` sono rappresentazioni derivate. Il file `README.pt-BR.md` 
 
 ## Skill di Architettura delle Decisioni
 
-La [skill decision-architecture](./skills/decision-architecture/SKILL.md) è stata creata a partire dai contenuti di questo libro per aiutare gli utenti a strutturare, analizzare ed evolvere le proprie decisioni. Applica le sei dimensioni interdipendenti del libro senza dipendere da un metodo specifico, aiutando a chiarire il contesto, gli obiettivi, le incertezze, le conseguenze e i passi successivi.
+La [skill decision-architecture](https://github.com/cpzjunior/skills/tree/main/business/decision-architecture) è stata creata a partire dai contenuti di questo libro per aiutare gli utenti a strutturare, analizzare ed evolvere le proprie decisioni. Applica le sei dimensioni interdipendenti del libro senza dipendere da un metodo specifico, aiutando a chiarire il contesto, gli obiettivi, le incertezze, le conseguenze e i passi successivi.
 
 ## Licenza
 

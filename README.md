@@ -70,7 +70,7 @@ The `README.ai.md` files are derived representations. The `README.pt-BR.md` file
 
 ## Decision Architecture skill
 
-The [decision-architecture skill](./skills/decision-architecture/SKILL.md) was developed from the content of this book to help users structure, analyze, and evolve their decisions. It applies the book's six interdependent dimensions in a method-independent way, supporting users as they clarify context, objectives, uncertainty, consequences, and next steps.
+The [decision-architecture skill](https://github.com/cpzjunior/skills/tree/main/business/decision-architecture) was developed from the content of this book to help users structure, analyze, and evolve their decisions. It applies the book's six interdependent dimensions in a method-independent way, supporting users as they clarify context, objectives, uncertainty, consequences, and next steps.
 
 ## License
 
