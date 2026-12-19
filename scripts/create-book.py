@@ -151,6 +151,21 @@ def build_resource_path(chapter_paths):
     )
 
 
+def remove_language_table(content):
+    """Remove the language navigation table placed before the chapter title."""
+    lines = content.splitlines()
+
+    for index, line in enumerate(lines):
+        if line.startswith("# "):
+            header = [
+                item for item in lines[:index]
+                if not item.lstrip("\ufeff").startswith("|")
+            ]
+            return "\n".join(header + lines[index:]).strip()
+
+    raise ValueError("Chapter title not found.")
+
+
 def create_combined_markdown(chapter_paths, destination, add_page_breaks):
     """Combine chapters while preserving the configured order."""
     with destination.open("w", encoding="utf-8") as output_file:
@@ -166,7 +181,7 @@ def create_combined_markdown(chapter_paths, destination, add_page_breaks):
                 encoding="utf-8"
             )
 
-            output_file.write(chapter_content)
+            output_file.write(remove_language_table(chapter_content))
             output_file.write("\n\n")
 
 
@@ -213,13 +228,13 @@ def create_pdf_header(cover_path, destination):
 % Insert the cover as the background of the first page.
 \AtBeginDocument{{
     \thispagestyle{{empty}}
-    \AddToShipoutPictureBG*{{
-        \AtPageLowerLeft{{
+    \AddToShipoutPictureBG*{{%
+        \AtPageLowerLeft{{%
             \includegraphics[
                 width=\paperwidth,
                 height=\paperheight
-            ]{{{cover_relative_path}}}
-        }}
+            ]{{{cover_relative_path}}}%
+        }}%
     }}
     \null
     \clearpage
